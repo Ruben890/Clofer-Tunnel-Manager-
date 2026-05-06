@@ -1,0 +1,20 @@
+<svg width="520" height="150" viewBox="0 0 520 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M101 28C70 17 35 39 30 73C35 107 70 129 101 118" stroke="url(#arc)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M28 73H70" stroke="#00D2FF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="28" cy="73" r="14" fill="#00D2FF"/>
+  <circle cx="72" cy="73" r="17" fill="#4F8CFF"/>
+  <circle cx="94" cy="73" r="6.5" fill="#00D2FF"/>
+  <circle cx="113" cy="73" r="6.5" fill="#4F8CFF"/>
+  <circle cx="132" cy="73" r="6.5" fill="#7C5CFF"/>
+  <circle cx="103" cy="28" r="10.5" fill="#7C5CFF"/>
+  <circle cx="103" cy="118" r="10.5" fill="#7C5CFF"/>
+  <text x="164" y="83" fill="#EAF2FF" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="0">Clofer</text>
+  <text x="168" y="119" fill="#AAB8D8" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="6">CONNECT. TUNNEL. ANYWHERE.</text>
+  <defs>
+    <linearGradient id="arc" x1="24" y1="73" x2="109" y2="73" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D2FF"/>
+      <stop offset="0.52" stop-color="#4F8CFF"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+  </defs>
+</svg>
